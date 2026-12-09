@@ -19,5 +19,24 @@
     "monetized": true,
     "isrc": "DEP960300042",
     "added": 1796817081973
+  },
+  {
+    "id": "gh-2mswjd",
+    "title": "Test Silence",
+    "artist": "UNCUT Test",
+    "album": "UNCUT Storage",
+    "url": "https://raw.githubusercontent.com/geerak1s-hash/UNCUT-Storage/main/tracks/UNCUT%20Test%20-%20Test%20Silence.mp3",
+    "genres": [],
+    "moods": [],
+    "energy": 0.55,
+    "duration": null,
+    "image": "",
+    "cover": 0,
+    "source": "github",
+    "shareUrl": "",
+    "license": "Загружено в UNCUT",
+    "monetized": false,
+    "isrc": "",
+    "added": 1796818328528
   }
 ]
