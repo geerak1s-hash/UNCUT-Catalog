@@ -19,24 +19,5 @@
     "monetized": true,
     "isrc": "DEP960300042",
     "added": 1796817081973
-  },
-  {
-    "id": "gh-ne3lxh",
-    "title": "Total Eclipse of the Heart",
-    "artist": "Bonnie Tyler",
-    "album": "UNCUT Storage",
-    "url": "https://raw.githubusercontent.com/geerak1s-hash/UNCUT-Storage/main/tracks/Bonnie%20Tyler%20-%20Total%20Eclipse%20of%20the%20Heart.mp3",
-    "genres": [],
-    "moods": [],
-    "energy": 0.55,
-    "duration": 267,
-    "image": "",
-    "cover": 0,
-    "source": "github",
-    "shareUrl": "",
-    "license": "Загружено в UNCUT",
-    "monetized": false,
-    "isrc": "",
-    "added": 1796818362058
   }
 ]
